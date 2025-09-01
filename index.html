@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cute Dating Adventure 💕</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Floating Hearts Background -->
+    <div class="hearts-container">
+        <div class="heart" style="--delay: 0s; --duration: 3s; left: 10%;"></div>
+        <div class="heart" style="--delay: 1s; --duration: 4s; left: 20%;"></div>
+        <div class="heart" style="--delay: 2s; --duration: 3.5s; left: 30%;"></div>
+        <div class="heart" style="--delay: 0.5s; --duration: 4.5s; left: 40%;"></div>
+        <div class="heart" style="--delay: 1.5s; --duration: 3.2s; left: 50%;"></div>
+        <div class="heart" style="--delay: 2.5s; --duration: 4.2s; left: 60%;"></div>
+        <div class="heart" style="--delay: 3s; --duration: 3.8s; left: 70%;"></div>
+        <div class="heart" style="--delay: 3.5s; --duration: 4.1s; left: 80%;"></div>
+        <div class="heart" style="--delay: 4s; --duration: 3.3s; left: 90%;"></div>
+    </div>
+
+    <!-- Welcome Screen -->
+    <div id="welcome-screen" class="screen active">
+        <div class="container">
+            <div class="teddy-container">
+                <div class="teddy-bear" id="welcome-teddy">
+                    <!-- Teddy Head -->
+                    <div class="teddy-head">
+                        <div class="ear ear-left"></div>
+                        <div class="ear ear-right"></div>
+                        <div class="head-main">
+                            <div class="eye eye-left">
+                                <div class="pupil"></div>
+                                <div class="sparkle"></div>
+                            </div>
+                            <div class="eye eye-right">
+                                <div class="pupil"></div>
+                                <div class="sparkle"></div>
+                            </div>
+                            <div class="snout">
+                                <div class="nose"></div>
+                                <div class="mouth"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Teddy Body -->
+                    <div class="teddy-body">
+                        <div class="arm arm-left"></div>
+                        <div class="arm arm-right"></div>
+                        <div class="belly">
+                            <div class="belly-pattern"></div>
+                        </div>
+                        <div class="leg leg-left"></div>
+                        <div class="leg leg-right"></div>
+                    </div>
+                </div>
+            </div>
+
+            <h1 class="main-title">Let's Go on a Cute Date! 💕</h1>
+            <p class="subtitle">Your adorable teddy guide is here to help!</p>
+            <button class="cute-btn primary-btn" id="start-btn">
+                <span>Start Dating Adventure</span>
+                <div class="btn-sparkle"></div>
+            </button>
+        </div>
+    </div>
+
+    <!-- Decision Screen -->
+    <div id="decision-screen" class="screen">
+        <div class="container">
+            <div class="teddy-container">
+                <div class="teddy-bear" id="decision-teddy">
+                    <!-- Same teddy structure but with dynamic states -->
+                    <div class="teddy-head">
+                        <div class="ear ear-left"></div>
+                        <div class="ear ear-right"></div>
+                        <div class="head-main">
+                            <div class="eye eye-left">
+                                <div class="pupil"></div>
+                                <div class="sparkle"></div>
+                            </div>
+                            <div class="eye eye-right">
+                                <div class="pupil"></div>
+                                <div class="sparkle"></div>
+                            </div>
+                            <div class="snout">
+                                <div class="nose"></div>
+                                <div class="mouth" id="teddy-mouth"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="teddy-body">
+                        <div class="arm arm-left" id="arm-left"></div>
+                        <div class="arm arm-right" id="arm-right"></div>
+                        <div class="belly">
+                            <div class="belly-pattern"></div>
+                        </div>
+                        <div class="leg leg-left"></div>
+                        <div class="leg leg-right"></div>
+                    </div>
+                    <!-- Knife (hidden initially) -->
+                    <div class="knife" id="knife">🔪</div>
+                </div>
+            </div>
+
+            <h2 class="question-text" id="question-text">Would you like to go on a date with me? 🥺</h2>
+
+            <div class="button-container">
+                <button class="cute-btn yes-btn" id="yes-btn">
+                    <span>YES 💕</span>
+                    <div class="btn-sparkle"></div>
+                </button>
+                <button class="cute-btn no-btn" id="no-btn">
+                    <span>NO 😔</span>
+                    <div class="btn-sparkle"></div>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Location Selection Screen -->
+    <div id="location-screen" class="screen">
+        <div class="container">
+            <div class="small-teddy">
+                <div class="teddy-bear small">
+                    <div class="teddy-head">
+                        <div class="ear ear-left"></div>
+                        <div class="ear ear-right"></div>
+                        <div class="head-main">
+                            <div class="eye eye-left">
+                                <div class="pupil"></div>
+                            </div>
+                            <div class="eye eye-right">
+                                <div class="pupil"></div>
+                            </div>
+                            <div class="snout">
+                                <div class="nose"></div>
+                                <div class="mouth"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <h2 class="location-title">Where should we have our cute date? 💕</h2>
+
+            <div class="locations-grid">
+                <div class="location-card" data-location="P&M Mall" data-address="Bistupur Main Rd, South Park, Bistupur, Jamshedpur">
+                    <div class="location-icon">🛍️</div>
+                    <h3>P&M Mall</h3>
+                    <p>Shopping and fun together!</p>
+                    <div class="location-address">Bistupur Main Rd, Jamshedpur</div>
+                </div>
+
+                <div class="location-card" data-location="Cafe Coffee Day" data-address="Bistupur Main Rd, Bistupur, Jamshedpur">
+                    <div class="location-icon">☕</div>
+                    <h3>Cafe Coffee Day</h3>
+                    <p>Cozy coffee date vibes!</p>
+                    <div class="location-address">Bistupur Main Rd, Jamshedpur</div>
+                </div>
+
+                <div class="location-card" data-location="Starbucks" data-address="Inner Cir Rd, Kadma, Jamshedpur">
+                    <div class="location-icon">⭐</div>
+                    <h3>Starbucks</h3>
+                    <p>Premium coffee experience!</p>
+                    <div class="location-address">Inner Cir Rd, Kadma, Jamshedpur</div>
+                </div>
+
+                <div class="location-card" data-location="Kruti Coffee" data-address="The Sonnet, Inner Cir Rd, Bistupur, Jamshedpur">
+                    <div class="location-icon">💝</div>
+                    <h3>Kruti Coffee</h3>
+                    <p>Local favorite spot!</p>
+                    <div class="location-address">The Sonnet, Bistupur, Jamshedpur</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Confirmation Screen -->
+    <div id="confirmation-screen" class="screen">
+        <div class="container">
+            <div class="small-teddy excited">
+                <div class="teddy-bear small">
+                    <div class="teddy-head">
+                        <div class="ear ear-left"></div>
+                        <div class="ear ear-right"></div>
+                        <div class="head-main">
+                            <div class="eye eye-left">
+                                <div class="pupil"></div>
+                            </div>
+                            <div class="eye eye-right">
+                                <div class="pupil"></div>
+                            </div>
+                            <div class="snout">
+                                <div class="nose"></div>
+                                <div class="mouth"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <h2>Perfect choice! 💕</h2>
+
+            <div class="selected-location">
+                <div class="selected-icon" id="selected-icon">📍</div>
+                <h3 id="selected-name">Selected Location</h3>
+                <p id="selected-address">Address will appear here</p>
+            </div>
+
+            <div class="button-container">
+                <button class="cute-btn primary-btn" id="confirm-btn">
+                    <span>Yes, let's go! 💕</span>
+                    <div class="btn-sparkle"></div>
+                </button>
+                <button class="cute-btn secondary-btn" id="back-btn">
+                    <span>Maybe try another place?</span>
+                    <div class="btn-sparkle"></div>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Confetti Animation -->
+    <div class="confetti" id="confetti">
+        <div class="confetti-piece"></div>
+        <div class="confetti-piece"></div>
+        <div class="confetti-piece"></div>
+        <div class="confetti-piece"></div>
+        <div class="confetti-piece"></div>
+        <div class="confetti-piece"></div>
+        <div class="confetti-piece"></div>
+        <div class="confetti-piece"></div>
+        <div class="confetti-piece"></div>
+        <div class="confetti-piece"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

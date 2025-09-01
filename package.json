@@ -1,0 +1,45 @@
+{
+  "name": "cute-dating-app",
+  "version": "1.0.0",
+  "description": "A adorable, mobile-first dating web application with a cute teddy bear guide",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server . -p 3000 -o",
+    "dev": "npx live-server --port=3000 --entry-file=index.html",
+    "build": "echo 'No build step required - pure HTML/CSS/JS'",
+    "deploy": "npm run build && npx gh-pages -d .",
+    "test": "echo 'No tests specified'"
+  },
+  "keywords": [
+    "dating",
+    "cute",
+    "mobile",
+    "teddy-bear",
+    "web-app",
+    "whatsapp",
+    "violet",
+    "pink",
+    "animation",
+    "javascript"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/cute-dating-app.git"
+  },
+  "homepage": "https://yourusername.github.io/cute-dating-app",
+  "devDependencies": {
+    "http-server": "^14.1.1",
+    "live-server": "^1.2.2",
+    "gh-pages": "^6.0.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ]
+}
